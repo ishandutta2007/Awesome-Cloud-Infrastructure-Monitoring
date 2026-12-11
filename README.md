@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Cloud Infrastructure Monitoring Banner" width="100%" />
+</p>
+
 # Awesome-Cloud-Infrastructure-Monitoring
 
 ## Top Cloud Infrastructure Monitoring Tools Ecosystem
