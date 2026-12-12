@@ -112,15 +112,16 @@ Below are leading open-source **Cloud Infrastructure Monitoring, Time-Series Met
 
 ## 📈 Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Infrastructure-Monitoring&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Cloud-Infrastructure-Monitoring&Date)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Infrastructure-Monitoring&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-Infrastructure-Monitoring&type=date&legend=top-left)
 
 ---
 
 ## 💖 Support
 
-If you find this **Awesome Cloud Infrastructure Monitoring** directory helpful, please consider:
+Thank you for exploring **Awesome Cloud Infrastructure Monitoring**! If you find this directory helpful, please consider:
 - ⭐ **Starring** the repository to help others discover it.
 - 🔀 **Forking** or sharing it with your DevOps, SRE, and Cloud Engineering teams.
+- ☕ **Buying me a coffee** via the [GitHub Sponsor Dashboard](https://github.com/sponsors/ishandutta2007).
 
 ---
 
