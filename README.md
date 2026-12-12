@@ -4,7 +4,7 @@
 
 # Awesome-Cloud-Infrastructure-Monitoring
 
-## Top Cloud Infrastructure Monitoring Tools Ecosystem
+### Top Cloud Infrastructure Monitoring Tools Ecosystem
 
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-✔-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
@@ -84,7 +84,7 @@ Below is a detailed comparison of commercial Cloud Infrastructure Monitoring and
 | **[LogicMonitor](https://logicmonitor.com)** | **~$2.4B+ Valuation** (Vista Equity Partners; $800M+ recent round) | 🔵 Automated SaaS-based hybrid infrastructure and AI observability platform (**LM Envision**) with 3,000+ pre-built collector templates. | AWS, Azure, GCP, Kubernetes, VMware, NetApp, Cisco, Linux/Windows, Storage & Firewalls | **Quote-based** (Per-resource/device monthly subscription; Infrastructure & Hybrid Observability tiers) | **No permanent free tier**; **14-day free trial** with agentless collector auto-discovery |
 # Awesome-Cloud-Infrastructure-Monitoring
 
-# Top Cloud Infrastructure Monitoring Tools Ecosystem
+## Top Cloud Infrastructure Monitoring Tools Ecosystem
 
 <p align="center">
   <a href="https://github.com"><img src="https://shields.io✔-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
